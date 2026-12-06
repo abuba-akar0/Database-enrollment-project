@@ -1,0 +1,5 @@
+clients,duration_seconds,total_ops,throughput_ops_per_sec,avg_latency_ms,p95_latency_ms,errors,transcript_read_ops,offering_read_ops,roster_read_ops,request_insert_ops,confirm_attempt_ops,confirm_success_ops,confirm_rejected_ops,duplicate_request_rejections,actual_read_percent,actual_insert_percent,actual_critical_percent,pending_pool_exhaustions
+1,60,16294,271.57,3.667,8.675,0,8216,1646,1636,3156,1640,1640,0,30,70.57,19.37,10.07,0
+4,60,30203,503.38,7.93,23.822,0,15080,3044,3017,5988,3074,3074,0,63,70.0,19.83,10.18,0
+8,60,30713,511.88,15.611,45.342,0,15373,3026,3070,6154,3090,3090,0,70,69.9,20.04,10.06,0
+16,60,31231,520.52,30.73,84.361,0,15727,3107,3104,6213,3080,3080,0,67,70.24,19.89,9.86,0
