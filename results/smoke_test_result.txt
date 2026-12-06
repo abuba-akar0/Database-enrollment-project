@@ -1,0 +1,5 @@
+Critical enrollment final-seat smoke test (team run)
+Result: PASS
+Outcomes: CONFIRMED and CAPACITY_FULL
+Final enrolledCount: 1
+Final confirmed count: 1

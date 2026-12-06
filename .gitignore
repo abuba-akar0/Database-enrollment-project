@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+results/*.png
+results/*.csv
+!results/.gitkeep
+
+!results/baseline_results_template.csv
+
+docs/rendered/
+docs/slides_rendered/

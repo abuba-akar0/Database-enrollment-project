@@ -1,0 +1,35 @@
+services:
+  mongodb:
+    image: mongo:8.0
+    container_name: riphah-enrollment-mongodb
+    command: ["mongod", "--replSet", "rs0", "--bind_ip_all", "--port", "27017"]
+    ports:
+      - "127.0.0.1:27017:27017"
+    volumes:
+      - mongo_data:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    restart: unless-stopped
+
+  tools:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    profiles: ["tools"]
+    working_dir: /workspace
+    volumes:
+      - ./:/workspace
+    environment:
+      MONGO_URI: mongodb://mongodb:27017/?replicaSet=rs0
+      MONGO_DIRECT_URI: mongodb://mongodb:27017/?directConnection=true
+      MONGO_DATABASE: university_enrollment
+      PYTHONUNBUFFERED: "1"
+    depends_on:
+      mongodb:
+        condition: service_healthy
+
+volumes:
+  mongo_data:

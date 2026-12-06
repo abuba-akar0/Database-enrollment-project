@@ -1,0 +1,10 @@
+Host and benchmark environment
+- CPU: Intel(R) Core(TM) i5-3360M CPU @ 2.80GHz; 2 physical cores, 4 logical processors
+- Installed RAM: 8 GB (7.86 GiB reported by Windows)
+- OS: Windows 10 Pro, version 22H2, build 19045.7846 (64-bit)
+- Docker Engine: 29.10.1 (client and server)
+- Docker Compose: v5.8.1
+- MongoDB image: mongo:8.0; confirmed on the benchmark container (image ID sha256:9441accde1ef1963cd2c03f8b375d0e68fd0eec1ee087fb5735a4a688023e4f4)
+- Other applications/workloads during benchmarks: Not recorded in available logs; confirm with the person who ran the benchmark before final submission.
+
+Benchmark results are actual run outputs recorded in baseline_results.csv. Host metadata above was collected from the current Windows/Docker host; the concurrent workload condition is intentionally left unasserted pending operator confirmation.
